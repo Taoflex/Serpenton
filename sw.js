@@ -1,5 +1,5 @@
-// Serpentón 2.13: permite abrir la planilla sin internet. Con internet trae siempre la última versión.
-const CACHE = 'serpenton-2.13';
+// Serpentón 2.14: permite abrir la planilla sin internet. Con internet trae siempre la última versión.
+const CACHE = 'serpenton-2.14';
 const ARCHIVOS = ['./', 'manifest.json', 'icono-192.png', 'icono-512.png'];
 
 self.addEventListener('install', e => {
